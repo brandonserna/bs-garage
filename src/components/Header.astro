@@ -1,4 +1,5 @@
 ---
+import { site } from '../data/site';
 const { current = '' } = Astro.props;
 const links = [
   { href: '/garage/s14/', label: 'CARS', id: 'garage' },
@@ -20,7 +21,7 @@ const links = [
       {links.map((l) => (
         <a class:list={['navlink', { current: current === l.id }]} href={l.href} aria-current={current === l.id ? 'page' : undefined}>{l.label}</a>
       ))}
-      <a class="btn sm" href="/build-log/">FOLLOW THE BUILD</a>
+      <a class="btn sm" href={site.youtube} target="_blank" rel="noopener">YOUTUBE</a>
     </div>
   </nav>
 </header>
