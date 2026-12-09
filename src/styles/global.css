@@ -101,6 +101,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-vis
 .flower { position: absolute; height: auto; pointer-events: none; }
 .band { display: flex; justify-content: center; padding: 0 24px; }
 .band img { width: 100%; max-width: 1206px; height: auto; display: block; }
+.band.small img { max-width: 513px; }
 .band.flip img { transform: scaleX(-1); }
 
 /* sticker label ribbon */
