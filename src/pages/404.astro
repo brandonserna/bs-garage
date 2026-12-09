@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Not found" description="That page doesn't exist.">
+  <main class="wrap page">
+    <h1 class="display h-page lettering">404</h1>
+    <p class="lead">That page doesn't exist.</p>
+    <div class="links">
+      <a class="btn" href="/">HOME</a>
+      <a class="btn cyan" href="/garage/s14/">CARS</a>
+      <a class="btn cyan" href="/build-log/">BUILD LOG</a>
+    </div>
+  </main>
+</Base>
+<style>
+  .page { padding-top: 64px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 24px; }
+  .links { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px; }
+</style>
